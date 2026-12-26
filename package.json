@@ -1,6 +1,6 @@
 {
   "name": "vaultwares-decompile",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "VaultWares security research tool — API mapping, JS deobfuscation, and AI-powered code reconstruction",
   "type": "module",
   "main": "src/main/index.js",
@@ -8,7 +8,7 @@
     "start": "electron .",
     "dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
     "build": "vite build",
-    "dist": "npm run build && electron-builder",
+    "dist": "npm run build && node scripts/build-installer.cjs",
     "test": "node --experimental-vm-modules node_modules/.bin/jest",
     "lint": "eslint src --ext .js,.jsx"
   },
